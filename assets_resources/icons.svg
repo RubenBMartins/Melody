@@ -24,9 +24,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="px"
-     inkscape:zoom="0.1767767"
-     inkscape:cx="1716.8552"
-     inkscape:cy="410.12192"
+     inkscape:zoom="1"
+     inkscape:cx="-230.49999"
+     inkscape:cy="-347.49999"
      inkscape:window-width="1920"
      inkscape:window-height="1057"
      inkscape:window-x="-8"
@@ -125,9 +125,49 @@
        id="page9"
        margin="0"
        bleed="0" />
+    <inkscape:page
+       x="-236"
+       y="0"
+       width="192"
+       height="108"
+       id="page8"
+       margin="0"
+       bleed="0" />
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <linearGradient
+       id="linearGradient27"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ba82ff;stop-opacity:0;"
+         offset="0"
+         id="stop25" />
+      <stop
+         style="stop-color:#8295ff;stop-opacity:0;"
+         offset="0.36252704"
+         id="stop26" />
+      <stop
+         style="stop-color:#8295ff;stop-opacity:1;"
+         offset="1"
+         id="stop27" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient9"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ba82ff;stop-opacity:0;"
+         offset="0"
+         id="stop21" />
+      <stop
+         style="stop-color:#ba82ff;stop-opacity:0;"
+         offset="0.36252704"
+         id="stop12" />
+      <stop
+         style="stop-color:#ba82ff;stop-opacity:1;"
+         offset="1"
+         id="stop9" />
+    </linearGradient>
     <linearGradient
        id="linearGradient472"
        inkscape:collect="always">
@@ -967,6 +1007,41 @@
          style="fill:context-stroke;fill-rule:evenodd;stroke:none"
          id="path8-0" />
     </marker>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient9"
+       id="radialGradient14"
+       cx="-525.56079"
+       cy="-2928.9573"
+       fx="-525.56079"
+       fy="-2928.9573"
+       r="91.5"
+       gradientTransform="matrix(2.7431693,0,0,0.92623081,1302.4523,2746.784)"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient27"
+       id="radialGradient25"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2.3191882,0,0,0.78307363,693.25449,-582.10533)"
+       cx="-525.56079"
+       cy="-2928.9573"
+       fx="-525.56079"
+       fy="-2928.9573"
+       r="91.5" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter25"
+       x="-0.080980524"
+       y="-0.16651051"
+       width="1.161961"
+       height="1.333021">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="5.2204002"
+         id="feGaussianBlur25" />
+    </filter>
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -1550,5 +1625,33 @@
        cy="-1337.6985"
        r="72.698509"
        transform="scale(1,-1)" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke-width:1.99937;stroke-linecap:round;stroke-linejoin:round"
+       id="rect8"
+       width="192"
+       height="108"
+       x="-236"
+       y="0"
+       rx="0"
+       ry="0" />
+    <rect
+       style="opacity:0.5;fill:url(#radialGradient14);fill-rule:evenodd;stroke:none;stroke-width:1.77195;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       id="rect9"
+       width="183"
+       height="89"
+       x="-231.5"
+       y="15.5"
+       rx="18.127357"
+       ry="15.75" />
+    <rect
+       style="opacity:0.5;mix-blend-mode:normal;fill:url(#radialGradient25);fill-rule:evenodd;stroke:none;stroke-width:1.49808;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;filter:url(#filter25)"
+       id="rect25"
+       width="154.71573"
+       height="75.244263"
+       x="-603.61182"
+       y="-2891.2451"
+       rx="15.325614"
+       ry="13.315698"
+       transform="matrix(1.0640764,0,0,-1,420.32796,-2803.4719)" />
   </g>
 </svg>
