@@ -37,7 +37,7 @@ try:
 except pygame.error as e:
     print(f"Erreur de chargement d'image: {e}")
 game_state = "MENU"
-playbutton = Play(256, 256)
+playbutton = Play(96, 96)
 playbutton.rect.x = 100
 playbutton.rect.y = 100 
 running = True
