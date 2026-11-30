@@ -39,7 +39,7 @@ except pygame.error as e:
 game_state = "MENU"
 playbutton = Play(96, 96)
 playbutton.rect.x = centerx=screen.get_width() // 2 - 48
-playbutton.rect.y = 700
+playbutton.rect.y = 800
 running = True
 while running:
     # -------------------------------------------------------------
@@ -88,7 +88,7 @@ while running:
     # -------------------------------------------------------------
     if game_state == "MENU":
         screen.blit(background, (0,0))
-        logo_rect = appicon.get_rect(centerx=screen.get_width() // 2, y=50)
+        logo_rect = appicon.get_rect(centerx=screen.get_width() // 2, y=200)
         if appicon.get_width() == appicon.get_height():
             screen.blit(appicon, logo_rect)
         else:
