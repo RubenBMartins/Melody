@@ -31,7 +31,7 @@ listmus = [
 ]
 # Safely load your assets
 try:
-    placeholder = pygame.image.load(ASSETSDIR/'placeholder.png')
+    background = pygame.image.load(ASSETSDIR/'background.png')
     appicon = pygame.image.load(ASSETSDIR/'applogo.png')
     pygame.display.set_icon(appicon)
 except pygame.error as e:
@@ -87,7 +87,7 @@ while running:
     # 2. RENDERING AND DRAWING SECTION
     # -------------------------------------------------------------
     if game_state == "MENU":
-        screen.blit(placeholder, (0,0))
+        screen.blit(background, (0,0))
         logo_rect = appicon.get_rect(centerx=screen.get_width() // 2, y=50)
         if appicon.get_width() == appicon.get_height():
             screen.blit(appicon, logo_rect)
