@@ -46,6 +46,10 @@ while running:
     # 1. THE SINGLE CENTRAL EVENT LOOP (All inputs handled here)
     # -------------------------------------------------------------
     for event in pygame.event.get():
+        if playbutton.rect.collidepoint(pygame.mouse.get_pos()):
+            pygame.mouse.set_cursor(pygame.SYSTEM_CURSOR_HAND)
+        else:
+            pygame.mouse.set_cursor(pygame.SYSTEM_CURSOR_ARROW)
         if event.type == pygame.QUIT:
             running = False
         if event.type == pygame.MOUSEBUTTONDOWN and window_focused:
