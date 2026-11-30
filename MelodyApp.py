@@ -48,8 +48,8 @@ while running:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             running = False
-        elif event.type == pygame.KEYDOWN and window_focused:
-            if event.key in (pygame.K_5, pygame.K_KP5):
+        if event.type == pygame.MOUSEBUTTONDOWN and window_focused:
+            if playbutton.rect.collidepoint(pygame.mouse.get_pos()):
                 song = (song + 1) % len(listmus)
                 pygame.mixer.music.load(str(listmus[song]))
                 audiofile = eyed3.load(str(listmus[song]))
@@ -70,7 +70,7 @@ while running:
                     ratio = 256 / appicon.get_height()
                     appicon = pygame.transform.smoothscale(appicon,(appicon.get_width()*ratio,256))
                 pygame.mixer.music.play(0)
-                pygame.display.set_caption('Melody : ' + listmus[song].stem)
+                pygame.display.set_caption('Melody : ' + listmus[song].stem)            
         elif game_state == "MENU":
             pass
         elif game_state == "GAME":
