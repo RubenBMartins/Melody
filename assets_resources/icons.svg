@@ -24,9 +24,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="px"
-     inkscape:zoom="1"
-     inkscape:cx="-230.49999"
-     inkscape:cy="-347.49999"
+     inkscape:zoom="2.8284271"
+     inkscape:cx="-191.44916"
+     inkscape:cy="49.320698"
      inkscape:window-width="1920"
      inkscape:window-height="1057"
      inkscape:window-x="-8"
@@ -132,7 +132,10 @@
        height="108"
        id="page8"
        margin="0"
-       bleed="0" />
+       bleed="0"
+       inkscape:export-filename="background.png"
+       inkscape:export-xdpi="960"
+       inkscape:export-ydpi="960" />
   </sodipodi:namedview>
   <defs
      id="defs1">
@@ -1042,6 +1045,19 @@
          stdDeviation="5.2204002"
          id="feGaussianBlur25" />
     </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter1"
+       x="-0.082184676"
+       y="-0.16898647"
+       width="1.1643694"
+       height="1.3379729">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="6.2665816"
+         id="feGaussianBlur1" />
+    </filter>
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -1635,7 +1651,7 @@
        rx="0"
        ry="0" />
     <rect
-       style="opacity:0.5;fill:url(#radialGradient14);fill-rule:evenodd;stroke:none;stroke-width:1.77195;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       style="opacity:0.5;fill:url(#radialGradient14);fill-rule:evenodd;stroke:none;stroke-width:1.77195;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;filter:url(#filter1)"
        id="rect9"
        width="183"
        height="89"
