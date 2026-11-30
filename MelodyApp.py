@@ -8,7 +8,7 @@ import eyed3
 from pathlib import Path
 from pygame._sdl2 import Window
 GAMEDIR = Path(__file__).parent.resolve() # Resolve is to clean up the path
-ASSETSDIR = GAMEDIR / 'assets_ressources'
+ASSETSDIR = GAMEDIR / 'assets_resources'
 MUSDIR = GAMEDIR / 'temp_musdir'
 pygame.init()
 pygame.font.init()

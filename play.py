@@ -2,7 +2,7 @@ import pygame
 from pathlib import Path
 
 GAMEDIR = Path(__file__).parent.resolve()
-ASSETSDIR = GAMEDIR / 'assets_ressources'
+ASSETSDIR = GAMEDIR / 'assets_resources'
 
 class Play(pygame.sprite.Sprite):
     def __init__(self, width, height):
