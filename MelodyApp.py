@@ -38,8 +38,8 @@ except pygame.error as e:
     print(f"Erreur de chargement d'image: {e}")
 game_state = "MENU"
 playbutton = Play(96, 96)
-playbutton.rect.x = 100
-playbutton.rect.y = 100 
+playbutton.rect.x = centerx=screen.get_width() // 2 - 48
+playbutton.rect.y = 700
 running = True
 while running:
     # -------------------------------------------------------------
@@ -62,17 +62,17 @@ while running:
                     image_stream = io.BytesIO(curimage.image_data)
                     appicon = pygame.image.load(image_stream, namehint="cover.jpg")
                     if appicon.get_height() > appicon.get_width():
-                        ratio = 256 / appicon.get_width()
-                        appicon = pygame.transform.smoothscale(appicon,(256,appicon.get_height()*ratio))
+                        ratio = 512 / appicon.get_width()
+                        appicon = pygame.transform.smoothscale(appicon,(512,appicon.get_height()*ratio))
                     elif appicon.get_height() < appicon.get_width():
-                        ratio = 256 / appicon.get_height()
-                        appicon = pygame.transform.smoothscale(appicon,(appicon.get_width()*ratio,256))
+                        ratio = 512 / appicon.get_height()
+                        appicon = pygame.transform.smoothscale(appicon,(appicon.get_width()*ratio,512))
                     else:
-                        appicon = pygame.transform.smoothscale(appicon,(256,256))
+                        appicon = pygame.transform.smoothscale(appicon,(512,512))
                 else:
                     appicon = pygame.image.load(ASSETSDIR/"NoIcon.png")
-                    ratio = 256 / appicon.get_height()
-                    appicon = pygame.transform.smoothscale(appicon,(appicon.get_width()*ratio,256))
+                    ratio = 512 / appicon.get_height()
+                    appicon = pygame.transform.smoothscale(appicon,(appicon.get_width()*ratio,512))
                 pygame.mixer.music.play(0)
                 pygame.display.set_caption('Melody : ' + listmus[song].stem)            
         elif game_state == "MENU":
@@ -92,7 +92,7 @@ while running:
         if appicon.get_width() == appicon.get_height():
             screen.blit(appicon, logo_rect)
         else:
-            screen.blit(appicon,(screen.get_width()//2-128,50),((appicon.get_width()//2)-128,(appicon.get_height()//2)-128,256,256))
+            screen.blit(appicon,(screen.get_width()//2-256,50),((appicon.get_width()//2)-256,(appicon.get_height()//2)-256,512,512))
         screen.blit(playbutton.image, playbutton.rect)
     elif game_state == "GAME":
         pass
